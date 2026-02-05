@@ -14,6 +14,18 @@ public class MenuAreas {
             switch (opcion) {
                 case "1":
                     System.out.print("ingrese el lado del cuadrado: ");
+                    double lado = sc.nextDouble();
+                    double areaCuadrado = lado * lado;
+                    System.out.println("El area del cuadrado es: " + areaCuadrado);
+                    break;
+                case "2":
+                    System.out.print("ingrese la base del triangulo: ");
+                    double base = sc.nextDouble();
+                    System.out.print("ingrese la altura del triangulo: ");
+                    double altura = sc.nextDouble();
+                    double areaTriangulo = (base * altura) / 2;
+                    System.out.println("El area del triangulo es: " + areaTriangulo);
+                    break;    
             }
         }
     }
